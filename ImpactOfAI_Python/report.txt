@@ -1,0 +1,42 @@
+=== Impact of AI – Data Summary ===
+Rows: 205  |  Columns: 20
+
+Columns:
+  - ID (dtype: int64)
+  - What is your age range? (dtype: object)
+  - What is your gender? (dtype: object)
+  - What is your education level? (dtype: object)
+  - What is your employment status? (dtype: object)
+  - What is your occupation? (optional) (dtype: object)
+  - How often do you use technological devices? (dtype: object)
+  - How much knowledge do you have about artificial intelligence (AI) technologies? (dtype: object)
+  - Do you generally trust artificial intelligence (AI)? (dtype: object)
+  - Do you think artificial intelligence (AI) will be generally beneficial or harmful to humanity? (dtype: object)
+  - Please rate how actively you use AI-powered products in your daily life on a scale from 1 to 5. (dtype: int64)
+  - Would you like to use more AI products in the future? (dtype: object)
+  - I think artificial intelligence (AI) could threaten individual freedoms. (dtype: object)
+  - Could artificial intelligence (AI) completely eliminate some professions? (dtype: object)
+  - Do you think your own job could be affected by artificial intelligence (AI)? (dtype: object)
+  - Do you believe that artificial intelligence (AI) should be limited by ethical rules? (dtype: object)
+  - Could artificial intelligence (AI) one day become conscious like humans? (dtype: object)
+  - Which of the following do you think is NOT an artificial intelligence (AI) application? (dtype: object)
+  - Which of the following is a machine learning algorithm used in the field of artificial intelligence? (dtype: object)
+  - The artificial intelligence application called 'ChatGPT' is an example of which type of AI system? (dtype: object)
+
+Numeric columns used for analysis (excluding ID):
+  - Please rate how actively you use AI-powered products in your daily life on a scale from 1 to 5.
+
+Descriptive statistics (numeric columns):
+       Please rate how actively you use AI-powered products in your daily life on a scale from 1 to 5.
+count                                                                                       205.000000
+mean                                                                                          2.424390
+std                                                                                           1.188338
+min                                                                                           1.000000
+25%                                                                                           1.000000
+50%                                                                                           2.000000
+75%                                                                                           3.000000
+max                                                                                           5.000000
+
+Correlation matrix (numeric columns):
+                                                                                                 Please rate how actively you use AI-powered products in your daily life on a scale from 1 to 5.
+Please rate how actively you use AI-powered products in your daily life on a scale from 1 to 5.                                                                                              1.0
